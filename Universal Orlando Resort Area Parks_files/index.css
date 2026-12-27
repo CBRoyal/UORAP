@@ -95,3 +95,6 @@
     margin-left: 40px;
     font-size: 20px;
 }
+.universal-parks-sections-text-containers{
+    flex-direction: column;
+}
