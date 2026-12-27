@@ -120,7 +120,7 @@
     transform: scale(1, 1);
 }
 #universal-volcano-bay-exploration-button{
-    margin-left: 60px;
+    margin-left: 255px;
     color: var(--universal-volcano-bay-card-exploration-button-text-color);
     background-color: var(--universal-volcano-bay-exploration-button-color);
 }
@@ -133,7 +133,7 @@
     transform: scale(1, 1);
 }
 #universal-epic-universe-exploration-button{
-    margin-left: 60px;
+    margin-left: 255px;
     color: var(--universal-website-navbar-link-color);
     background-color: var(--universal-epic-universe-card-exploration-button-color);
 }
