@@ -5,20 +5,14 @@
     --universal-website-navbar-link-color: #00008b;
     --universal-website-navbar-link-hover-color: #006400;
     --univesal-website-navbar-dropdown-menu-box-shadow-color: rgba(0,0,0,0.2);
-    --universal-islands-of-adventure-card-color: #a52a2a;
-    --universal-islands-of-adventure-card-text-color: #ff0000;
+    --universal-islands-of-adventure-exploration-button-border-color: #a52a2a;
     --universal-islands-of-adventure-card-exploration-button-color: #daa520;
-    --universal-studios-florida-card-color: #ffd700;
-    --universal-studios-florida-card-text-color: #ff8c00;
+    --universal-studios-florida-exploration-button-border-color: #ffd700;
     --universal-studios-florida-card-exploration-button-color: #f4a460;
     --universal-studios-florida-card-exploration-button-text-color: #ffff00;
-    --universal-volcano-bay-card-color: #708090;
-    --universal-volcano-bay-card-text-color: #7cfc00;
+    --universal-volcano-bay-exploration-button-border-color: #ff8c00;
     --universal-volcano-bay-card-exploration-button-text-color: #ffa500;
     --universal-epic-universe-card-exploration-button-color: #ee82ee;
-    --universal-citywalk-dining-card-exploration-button-color: #a0522d;
-    --universal-citywalk-shopping-card-color: #8b008b;
-    --universal-citywalk-shopping-card-exploration-button-hover-text-color: #008000;
 }
 #universal-orlando-resort-parks-webpage{
     color: var(--universal-website-main-text-color);
@@ -106,7 +100,7 @@
 #universal-islands-of-adventure-exploration-button:hover{
     transform: scale(1.5, 1.5);
     color: var(--universal-website-main-text-color);
-    border: 5px solid var(--universal-islands-of-adventure-card-color);
+    border: 5px solid var(--universal-islands-of-adventure-exploration-button-border-color);
 }
 #universal-islands-of-adventure-exploration-button:active{
     transform: scale(1, 1);
@@ -119,7 +113,7 @@
 #universal-studios-florida-exploration-button:hover{
     transform: scale(1.5, 1.5);
     color: var(--universal-website-main-text-color);
-    border: 5px solid var(--universal-studios-florida-card-color);
+    border: 5px solid var(--universal-studios-florida-exploration-button-border-color);
 }
 #universal-studios-florida-exploration-button:active{
     transform: scale(1, 1);
@@ -132,7 +126,7 @@
 #universal-volcano-bay-exploration-button:hover{
     transform: scale(1.5, 1.5);
     color: var(--universal-studios-florida-card-exploration-button-text-color);
-    border: 5px solid var(--universal-studios-florida-card-text-color);
+    border: 5px solid var(--universal-volcano-bay-exploration-button-border-color);
 }
 #universal-volcano-bay-exploration-button:active{
     transform: scale(1, 1);
