@@ -106,7 +106,7 @@
 #universal-islands-of-adventure-exploration-button:hover{
     transform: scale(1.5, 1.5);
     color: var(--universal-website-main-text-color);
-    border: 5px solid var(--universal-islands-of-adventure-card-color)
+    border: 5px solid var(--universal-islands-of-adventure-card-color);
 }
 #universal-islands-of-adventure-exploration-button:active{
     transform: scale(1, 1);
@@ -119,6 +119,7 @@
 #universal-studios-florida-exploration-button:hover{
     transform: scale(1.5, 1.5);
     color: var(--universal-website-main-text-color);
+    border: 5px solid var(--universal-studios-florida-card-color);
 }
 #universal-studios-florida-exploration-button:active{
     transform: scale(1, 1);
@@ -131,6 +132,7 @@
 #universal-volcano-bay-exploration-button:hover{
     transform: scale(1.5, 1.5);
     color: var(--universal-studios-florida-card-exploration-button-text-color);
+    border: 5px solid var(--universal-volcano-bay-card-color);
 }
 #universal-volcano-bay-exploration-button:active{
     transform: scale(1, 1);
@@ -143,6 +145,7 @@
 #universal-epic-universe-exploration-button:hover{
     transform: scale(1.5, 1.5);
     color: var(--universal-studios-florida-card-color);
+    border: 5px solid var(--universal-website-navbar-link-color);
 }
 #universal-epic-universe-exploration-button:active{
     transform: scale(1, 1);
