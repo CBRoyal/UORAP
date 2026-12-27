@@ -11,6 +11,7 @@
     --universal-studios-florida-card-exploration-button-color: #f4a460;
     --universal-studios-florida-card-exploration-button-text-color: #ffff00;
     --universal-volcano-bay-exploration-button-border-color: #ff8c00;
+    --universal-volcano-bay-exploration-button-color: #ff0000;
     --universal-volcano-bay-card-exploration-button-text-color: #ffa500;
     --universal-epic-universe-card-exploration-button-color: #ee82ee;
 }
@@ -121,7 +122,7 @@
 #universal-volcano-bay-exploration-button{
     margin-left: 60px;
     color: var(--universal-volcano-bay-card-exploration-button-text-color);
-    background-color: var(--universal-islands-of-adventure-card-text-color);
+    background-color: var(--universal-volcano-bay-exploration-button-color);
 }
 #universal-volcano-bay-exploration-button:hover{
     transform: scale(1.5, 1.5);
