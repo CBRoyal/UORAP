@@ -106,6 +106,7 @@
 #universal-islands-of-adventure-exploration-button:hover{
     transform: scale(1.5, 1.5);
     color: var(--universal-website-main-text-color);
+    border: 5px solid var(--universal-islands-of-adventure-card-color)
 }
 #universal-islands-of-adventure-exploration-button:active{
     transform: scale(1, 1);
