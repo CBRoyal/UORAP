@@ -107,7 +107,7 @@
     transform: scale(1, 1);
 }
 #universal-studios-florida-exploration-button{
-    margin-left: 60px;
+    margin-left: 160px;
     color: var(--universal-studios-florida-card-exploration-button-text-color);
     background-color: var(--universal-studios-florida-card-exploration-button-color);
 }
