@@ -6,15 +6,15 @@
     --universal-website-navbar-link-hover-color: #006400;
     --univesal-website-navbar-dropdown-menu-box-shadow-color: rgba(0,0,0,0.2);
     --universal-islands-of-adventure-exploration-button-border-color: #a52a2a;
-    --universal-islands-of-adventure-card-exploration-button-color: #daa520;
+    --universal-islands-of-adventure-exploration-button-color: #daa520;
     --universal-islands-of-adventure-exploration-button-text-color: #a0522d;
     --universal-studios-florida-exploration-button-border-color: #ffd700;
-    --universal-studios-florida-card-exploration-button-color: #f4a460;
-    --universal-studios-florida-card-exploration-button-text-color: #ffff00;
+    --universal-studios-florida-exploration-button-color: #f4a460;
+    --universal-studios-florida-exploration-button-text-color: #ffff00;
     --universal-volcano-bay-exploration-button-border-color: #ff8c00;
     --universal-volcano-bay-exploration-button-color: #ff0000;
-    --universal-volcano-bay-card-exploration-button-text-color: #ffa500;
-    --universal-epic-universe-card-exploration-button-color: #ee82ee;
+    --universal-volcano-bay-exploration-button-text-color: #ffa500;
+    --universal-epic-universe-exploration-button-color: #ee82ee;
 }
 #universal-orlando-resort-parks-webpage{
     color: var(--universal-website-main-text-color);
@@ -97,7 +97,7 @@
 #universal-islands-of-adventure-exploration-button{
     margin-left: 260px;
     color: var(--universal-islands-of-adventure-exploration-button-text-color);
-    background-color: var(--universal-islands-of-adventure-card-exploration-button-color);
+    background-color: var(--universal-islands-of-adventure-exploration-button-color);
 }
 #universal-islands-of-adventure-exploration-button:hover{
     transform: scale(1.5, 1.5);
@@ -109,8 +109,8 @@
 }
 #universal-studios-florida-exploration-button{
     margin-left: 180px;
-    color: var(--universal-studios-florida-card-exploration-button-text-color);
-    background-color: var(--universal-studios-florida-card-exploration-button-color);
+    color: var(--universal-studios-florida-exploration-button-text-color);
+    background-color: var(--universal-studios-florida-exploration-button-color);
 }
 #universal-studios-florida-exploration-button:hover{
     transform: scale(1.5, 1.5);
@@ -122,12 +122,12 @@
 }
 #universal-volcano-bay-exploration-button{
     margin-left: 255px;
-    color: var(--universal-volcano-bay-card-exploration-button-text-color);
+    color: var(--universal-volcano-bay-exploration-button-text-color);
     background-color: var(--universal-volcano-bay-exploration-button-color);
 }
 #universal-volcano-bay-exploration-button:hover{
     transform: scale(1.5, 1.5);
-    color: var(--universal-studios-florida-card-exploration-button-text-color);
+    color: var(--universal-studios-florida-exploration-button-text-color);
     border: 5px solid var(--universal-volcano-bay-exploration-button-border-color);
 }
 #universal-volcano-bay-exploration-button:active{
@@ -136,11 +136,11 @@
 #universal-epic-universe-exploration-button{
     margin-left: 255px;
     color: var(--universal-website-navbar-link-color);
-    background-color: var(--universal-epic-universe-card-exploration-button-color);
+    background-color: var(--universal-epic-universe-exploration-button-color);
 }
 #universal-epic-universe-exploration-button:hover{
     transform: scale(1.5, 1.5);
-    color: var(--universal-studios-florida-card-exploration-button-text-color);
+    color: var(--universal-studios-florida-exploration-button-text-color);
     border: 5px solid var(--universal-website-navbar-link-color);
 }
 #universal-epic-universe-exploration-button:active{
