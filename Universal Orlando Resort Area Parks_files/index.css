@@ -139,7 +139,7 @@
 }
 #universal-epic-universe-exploration-button:hover{
     transform: scale(1.5, 1.5);
-    color: var(--universal-studios-florida-card-color);
+    color: var(--universal-studios-florida-card-exploration-button-text-color);
     border: 5px solid var(--universal-website-navbar-link-color);
 }
 #universal-epic-universe-exploration-button:active{
