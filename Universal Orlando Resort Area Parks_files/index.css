@@ -132,7 +132,7 @@
 #universal-volcano-bay-exploration-button:hover{
     transform: scale(1.5, 1.5);
     color: var(--universal-studios-florida-card-exploration-button-text-color);
-    border: 5px solid var(--universal-volcano-bay-card-color);
+    border: 5px solid var(--universal-studios-florida-card-text-color);
 }
 #universal-volcano-bay-exploration-button:active{
     transform: scale(1, 1);
