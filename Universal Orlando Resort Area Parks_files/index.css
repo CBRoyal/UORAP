@@ -156,4 +156,7 @@
     #universal-orlando-resort-parks-page-main-description-text{
         margin-left: 0px
     }
+    .universal-parks-section-containers{
+        flex-direction: column;
+    }
 }
