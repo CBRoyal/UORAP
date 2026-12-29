@@ -159,4 +159,10 @@
     .universal-parks-section-containers{
         flex-direction: column;
     }
+    #universal-islands-of-adventure-header{
+        margin-left: 175px;
+    }
+    #universal-islands-of-adventure-image{
+        margin-left: 225px;
+    }
 }
