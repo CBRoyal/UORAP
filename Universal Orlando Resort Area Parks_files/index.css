@@ -146,3 +146,11 @@
 #universal-epic-universe-exploration-button:active{
     transform: scale(1, 1);
 }
+@media (max-width: 800px){
+    #universal-orlando-resort-parks-webpage-header{
+        margin-left: 100px;
+    }
+    #universal-orlando-resort-parks-main-image{
+        margin-left: 130px;
+    }
+}
