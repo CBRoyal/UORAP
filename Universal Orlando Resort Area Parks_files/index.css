@@ -153,9 +153,6 @@
     #universal-orlando-resort-parks-main-image{
         margin-left: 130px;
     }
-    #universal-orlando-resort-parks-page-main-description-text{
-        margin-left: 10px;
-    }
     .universal-parks-section-containers{
         flex-direction: column;
     }
@@ -170,6 +167,10 @@
     }
     #universal-islands-of-adventure-image, #universal-studios-florida-main-image{
         margin-left: 225px;
+    }
+    #universal-orlando-resort-parks-page-main-description-text,
+    #universal-studios-florida-section-text{
+        margin-left: 10px;
     }
     #universal-studios-florida-exploration-button{
         margin-left: 290px;
