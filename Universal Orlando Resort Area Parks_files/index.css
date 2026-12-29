@@ -178,10 +178,11 @@
     #universal-volcano-bay-header{
         margin-left: 240px;
     }
-    #universal-islands-of-adventure-logo-image, #universal-volcano-bay-main-image{
-        margin-left: 230px;
-    }
     #universal-volcano-bay-exploration-button{
         margin-left: 290px;
+    }
+    #universal-islands-of-adventure-logo-image, #universal-volcano-bay-main-image,
+    #universal-volcano-bay-logo-image{
+        margin-left: 230px;
     }
 }
