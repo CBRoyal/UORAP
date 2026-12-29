@@ -162,9 +162,6 @@
     #universal-islands-of-adventure-exploration-button{
         margin-left: 295px;
     }
-    #universal-islands-of-adventure-logo-image{
-        margin-left: 230px;
-    }
     #universal-studios-florida-header{
         margin-left: 215px;
     }
@@ -177,5 +174,11 @@
     }
     #universal-islands-of-adventure-header, #universal-studios-florida-logo-image{
         margin-left: 175px;
+    }
+    #universal-volcano-bay-header{
+        margin-left: 240px;
+    }
+    #universal-islands-of-adventure-logo-image, #universal-volcano-bay-main-image{
+        margin-left: 230px;
     }
 }
