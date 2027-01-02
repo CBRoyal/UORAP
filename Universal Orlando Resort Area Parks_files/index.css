@@ -94,17 +94,17 @@
 .universal-parks-sections-text-containers{
     flex-direction: column;
 }
-#universal-islands-of-adventure-exploration-button{
+#universals-islands-of-adventure-exploration-button{
     margin-left: 260px;
     color: var(--universal-islands-of-adventure-exploration-button-text-color);
     background-color: var(--universal-islands-of-adventure-exploration-button-color);
 }
-#universal-islands-of-adventure-exploration-button:hover{
+#universals-islands-of-adventure-exploration-button:hover{
     transform: scale(1.5, 1.5);
     color: var(--universal-website-main-text-color);
     border: 5px solid var(--universal-islands-of-adventure-exploration-button-border-color);
 }
-#universal-islands-of-adventure-exploration-button:active{
+#universals-islands-of-adventure-exploration-button:active{
     transform: scale(1, 1);
 }
 #universal-studios-florida-exploration-button{
@@ -159,13 +159,13 @@
     #universal-islands-of-adventure-section-text{
         margin-left: 15px;
     }
-    #universal-islands-of-adventure-exploration-button{
+    #universals-islands-of-adventure-exploration-button{
         margin-left: 295px;
     }
     #universal-studios-florida-header{
         margin-left: 215px;
     }
-    #universal-islands-of-adventure-image, #universal-studios-florida-main-image{
+    #universals-islands-of-adventure-image, #universal-studios-florida-main-image{
         margin-left: 225px;
     }
     #universal-orlando-resort-parks-page-main-description-text,
@@ -176,7 +176,7 @@
         margin-left: 290px;
         margin-bottom: 20px;
     }
-    #universal-islands-of-adventure-header, #universal-studios-florida-logo-image{
+    #universals-islands-of-adventure-header, #universal-studios-florida-logo-image{
         margin-left: 175px;
     }
     #universal-volcano-bay-header{
@@ -185,7 +185,7 @@
     #universal-volcano-bay-exploration-button{
         margin-left: 290px;
     }
-    #universal-islands-of-adventure-logo-image, #universal-volcano-bay-main-image,
+    #universals-islands-of-adventure-logo-image, #universal-volcano-bay-main-image,
     #universal-volcano-bay-logo-image{
         margin-left: 230px;
     }
@@ -212,10 +212,10 @@
         margin-left: 25px;
         width: 480px;
     }
-    #universal-islands-of-adventure-section-text{
+    #universals-islands-of-adventure-section-text{
         margin-left: 125px;
     }
-    #universal-islands-of-adventure-exploration-button{
+    #universals-islands-of-adventure-exploration-button{
         margin-left: 205px;
     }
     #universal-studios-florida-header{
@@ -238,15 +238,15 @@
     #universal-volcano-bay-exploration-button{
         margin-left: 200px;
     }
-    #universal-islands-of-adventure-image, #universal-volcano-bay-section-text,
+    #universals-islands-of-adventure-image, #universal-volcano-bay-section-text,
     #universal-epic-universe-header{
         margin-left: 130px;
     }
-    #universal-islands-of-adventure-logo-image, #universal-volcano-bay-main-image,
+    #universals-islands-of-adventure-logo-image, #universal-volcano-bay-main-image,
     #universal-volcano-bay-logo-image, #universal-epic-universe-main-image{
         margin-left: 140px;
     }
-    #universal-islands-of-adventure-header, #universal-epic-universe-section-text{
+    #universals-islands-of-adventure-header, #universal-epic-universe-section-text{
         margin-left: 135px;
     }
     #universal-epic-universe-exploration-button{
